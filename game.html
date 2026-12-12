@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#4f6a4b">
+  <title>Game Answers · Gloria &amp; Shannon · 19.12.2026</title>
+  <link rel="shortcut icon" href="favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --table: #efeadd;
+      --paper: #fdfaf2;
+      --white: #fffef9;
+      --sage: #4f6a4b;
+      --sage-2: #6f8a6a;
+      --sage-deep: #3e5539;
+      --wash: #eef1e8;
+      --line: #dcd9c9;
+      --ink: #2a3428;
+      --muted: #4d5b4a;
+      --gold: #87672b;
+      --gold-soft: #f5eedc;
+      --script: "Great Vibes", cursive;
+      --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--table);
+      color: var(--ink);
+      font: 500 18px/1.45 var(--serif);
+      -webkit-tap-highlight-color: transparent;
+    }
+    ::selection { background: var(--sage); color: #fff; }
+    h1, h2, h3, p { margin: 0; font-weight: inherit; }
+    svg { display: block; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+
+    /* ---------- The card ---------- */
+    main {
+      position: relative;
+      max-width: 460px;
+      margin: 12px auto 16px;
+      padding: 62px 24px 52px;
+      text-align: center;
+      background-color: var(--paper);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.35 0 0 0 0 0.25 0 0 0 0.07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      border: 1px solid var(--sage-2);
+      box-shadow: 0 1px 2px rgba(60, 70, 50, 0.08), 0 14px 30px -18px rgba(60, 70, 50, 0.45);
+    }
+    main::before {
+      content: ""; position: absolute; inset: 6px;
+      border: 1px solid var(--sage-2); opacity: 0.55; pointer-events: none;
+    }
+    @media (max-width: 480px) { main { margin: 10px; } }
+    .sprig { position: absolute; width: 68px; height: 68px; color: var(--sage-2); pointer-events: none; }
+    .sprig.tl { top: 2px; left: 2px; }
+    .sprig.tr { top: 2px; right: 2px; transform: scaleX(-1); }
+    .sprig.bl { bottom: 2px; left: 2px; transform: scaleY(-1); width: 54px; height: 54px; }
+    .sprig.br { bottom: 2px; right: 2px; transform: scale(-1, -1); width: 54px; height: 54px; }
+
+    .ornament { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 26px auto; color: var(--sage-2); }
+    .ornament::before, .ornament::after { content: ""; width: 54px; height: 1px; background: currentColor; opacity: 0.7; }
+
+    /* ---------- Header ---------- */
+    .names { font-family: var(--script); font-size: 46px; line-height: 1.05; color: var(--sage); }
+    .meta { margin-top: 6px; font-size: 16px; letter-spacing: 0.32em; color: var(--muted); padding-left: 0.32em; }
+    .thanks { margin-top: 10px; font-size: 22px; font-style: italic; font-weight: 600; }
+
+    /* ---------- Photo Challenge ---------- */
+    .lead { font-style: italic; font-size: 18px; color: var(--muted); }
+    .wheel { width: 96px; height: 96px; margin: 12px auto 6px; filter: drop-shadow(0 3px 5px rgba(60, 70, 50, 0.18)); }
+    .wheel .spin { transform-origin: 50px 50px; animation: spin 2.6s var(--ease) 0.3s both; }
+    @keyframes spin { from { transform: rotate(-660deg); } to { transform: rotate(0); } }
+    .challenge h2 { font-family: var(--script); font-size: 36px; line-height: 1.1; color: var(--sage); text-wrap: balance; }
+    .how { margin: 8px auto 0; max-width: 30ch; font-size: 18px; text-wrap: balance; }
+    .prize { margin-top: 10px; font-size: 17px; line-height: 1.35; color: var(--muted); }
+    .prize strong { display: block; font-size: 19px; color: var(--ink); font-weight: 700; }
+    .btn-upload {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      width: 100%; min-height: 54px; margin-top: 16px;
+      border-radius: 3px;
+      background: var(--sage); color: var(--white);
+      font: 700 17px var(--serif); letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none;
+      outline: 1px solid var(--sage); outline-offset: 3px;
+      transition: transform 0.2s var(--ease), background 0.2s;
+    }
+    .btn-upload:active { transform: scale(0.98); background: var(--sage-deep); }
+    .alt { margin-top: 12px; font-size: 16px; font-style: italic; color: var(--muted); }
+
+    /* ---------- Games ---------- */
+    .block h2 { font-family: var(--script); font-size: 34px; line-height: 1.1; color: var(--sage); }
+    .block + .block { margin-top: 22px; }
+    .reveal {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      width: 100%; min-height: 50px; margin-top: 10px;
+      border: 1px solid var(--sage-2); border-radius: 3px;
+      background: transparent; color: var(--sage-deep);
+      font: italic 600 19px var(--serif); cursor: pointer;
+      transition: background 0.2s;
+    }
+    .reveal:active { background: var(--wash); }
+    .reveal svg { transition: transform 0.3s var(--ease); }
+    .reveal[aria-expanded="true"] { border-color: var(--line); }
+    .reveal[aria-expanded="true"] svg { transform: rotate(180deg); }
+    .answers { margin-top: 8px; text-align: left; }
+    .answers[hidden] { display: none; }
+
+    .gw { list-style: none; margin: 0; padding: 0; counter-reset: q; }
+    .gw li {
+      display: grid; grid-template-columns: 22px 1fr auto; gap: 10px; align-items: center;
+      padding: 8px 0; border-bottom: 1px dotted var(--sage-2);
+      counter-increment: q;
+    }
+    .gw li::before { content: counter(q); font-size: 16px; font-style: italic; font-weight: 600; color: var(--sage-2); text-align: right; font-variant-numeric: tabular-nums; }
+    .gw li:last-child { border-bottom: 0; }
+    .pill {
+      min-width: 62px; padding: 1px 8px; border-radius: 2px;
+      font-size: 16px; font-weight: 700; text-align: center; letter-spacing: 0.04em;
+      border: 1px solid var(--sage);
+    }
+    .groom { background: var(--sage); color: var(--white); }
+    .bride { color: var(--sage-deep); background: var(--white); }
+    .gw li.both { background: var(--gold-soft); margin: 4px -8px; padding: 9px 8px; border-bottom: 0; }
+    .both .pill { background: var(--gold); border-color: var(--gold); color: var(--white); }
+    .both em { display: block; font-size: 16px; color: var(--gold); font-weight: 600; }
+    .tally { margin-top: 12px; text-align: center; font-size: 20px; font-style: italic; font-weight: 600; color: var(--sage); }
+
+    .grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 2px; max-width: 340px; margin: 8px auto 0; }
+    .cell { aspect-ratio: 1; position: relative; }
+    .cell.on {
+      display: flex; align-items: center; justify-content: center;
+      background: var(--white); border: 1px solid var(--sage);
+      font-size: clamp(16px, 4.6vw, 20px); font-weight: 700; color: var(--ink);
+    }
+    .cell .num { position: absolute; top: 0; left: 2px; font-size: 9px; line-height: 1.15; font-weight: 700; color: var(--sage); }
+    .words { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; margin-top: 14px; }
+    .words h3 { font-size: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); text-align: center; margin-bottom: 4px; }
+    .words ol { list-style: none; margin: 0; padding: 0; }
+    .words li { display: flex; gap: 8px; padding: 1px 0; letter-spacing: 0.05em; }
+    .words li b { min-width: 20px; text-align: right; color: var(--sage-2); font-variant-numeric: tabular-nums; }
+
+    /* ---------- Tonight: set like a menu card ---------- */
+    .tonight { list-style: none; margin: 10px 0 0; padding: 0; }
+    .tonight li { padding: 9px 0; }
+    .tonight li + li::before { content: ""; display: block; width: 18px; height: 1px; margin: 0 auto 13px; background: var(--sage-2); }
+    .tonight h3 { font-size: 17px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--sage-deep); }
+    .tonight p { font-size: 17px; font-style: italic; color: var(--muted); line-height: 1.35; margin-top: 2px; }
+    .tonight .at { display: block; font-size: 17px; font-weight: 500; font-style: italic; letter-spacing: 0; text-transform: none; color: var(--muted); margin-top: 2px; }
+
+    footer { padding-top: 4px; color: var(--muted); font-style: italic; }
+    footer .names { font-size: 36px; font-style: normal; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .wheel .spin { animation: none; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <svg class="sprig tl" viewBox="0 0 100 100" aria-hidden="true"><path d="M4 96 C22 76 48 46 92 10" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.55" transform="translate(14 82) rotate(-60)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.70" transform="translate(22 70) rotate(-20)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.85" transform="translate(30 63) rotate(-75)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.55" transform="translate(39 52) rotate(-25)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.70" transform="translate(47 46) rotate(-80)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.85" transform="translate(56 36) rotate(-30)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.55" transform="translate(64 30) rotate(-85)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.70" transform="translate(74 22) rotate(-35)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.85" transform="translate(84 15) rotate(-60)"/><circle cx="93" cy="9" r="2" fill="currentColor"/></svg>
+  <svg class="sprig tr" viewBox="0 0 100 100" aria-hidden="true"><path d="M4 96 C22 76 48 46 92 10" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.55" transform="translate(14 82) rotate(-60)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.70" transform="translate(22 70) rotate(-20)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.85" transform="translate(30 63) rotate(-75)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.55" transform="translate(39 52) rotate(-25)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.70" transform="translate(47 46) rotate(-80)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.85" transform="translate(56 36) rotate(-30)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.55" transform="translate(64 30) rotate(-85)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.70" transform="translate(74 22) rotate(-35)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.85" transform="translate(84 15) rotate(-60)"/><circle cx="93" cy="9" r="2" fill="currentColor"/></svg>
+  <svg class="sprig bl" viewBox="0 0 100 100" aria-hidden="true"><path d="M4 96 C22 76 48 46 92 10" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.55" transform="translate(14 82) rotate(-60)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.70" transform="translate(22 70) rotate(-20)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.85" transform="translate(30 63) rotate(-75)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.55" transform="translate(39 52) rotate(-25)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.70" transform="translate(47 46) rotate(-80)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.85" transform="translate(56 36) rotate(-30)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.55" transform="translate(64 30) rotate(-85)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.70" transform="translate(74 22) rotate(-35)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.85" transform="translate(84 15) rotate(-60)"/><circle cx="93" cy="9" r="2" fill="currentColor"/></svg>
+  <svg class="sprig br" viewBox="0 0 100 100" aria-hidden="true"><path d="M4 96 C22 76 48 46 92 10" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.55" transform="translate(14 82) rotate(-60)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.70" transform="translate(22 70) rotate(-20)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.85" transform="translate(30 63) rotate(-75)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.55" transform="translate(39 52) rotate(-25)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.70" transform="translate(47 46) rotate(-80)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.85" transform="translate(56 36) rotate(-30)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.55" transform="translate(64 30) rotate(-85)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.70" transform="translate(74 22) rotate(-35)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" opacity="0.85" transform="translate(84 15) rotate(-60)"/><circle cx="93" cy="9" r="2" fill="currentColor"/></svg>
+
+  <header class="masthead">
+    <h1 class="names">Gloria &amp; Shannon</h1>
+    <p class="meta">19.12.2026</p>
+    <p class="thanks">Thanks for playing!</p>
+  </header>
+
+  <div class="ornament" aria-hidden="true"><svg width="22" height="12" viewBox="0 0 22 12"><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" transform="translate(11 6) rotate(180) scale(0.6)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" transform="translate(11 6) scale(0.6)"/></svg></div>
+
+  <!-- Main call to action -->
+  <section class="challenge" aria-labelledby="cta-title">
+    <p class="lead">Before the night ends…</p>
+    <svg class="wheel" viewBox="0 0 100 100" aria-hidden="true">
+        <g class="spin">
+          <circle cx="50" cy="50" r="44" fill="#fffdf8"/>
+          <g id="segs"></g>
+          <circle cx="50" cy="50" r="44" fill="none" stroke="#4f6a4b" stroke-width="2"/>
+          <circle cx="50" cy="50" r="7" fill="#fffdf8" stroke="#4f6a4b" stroke-width="1.5"/>
+          <circle cx="50" cy="50" r="3" fill="#4f6a4b"/>
+        </g>
+        <path d="M43 1 L57 1 L50 14 Z" fill="#4f6a4b" stroke="#fffdf8" stroke-width="1.5" stroke-linejoin="round"/>
+      </svg>
+    <h2 id="cta-title">Now go spin the Photo Challenge Wheel!</h2>
+    <p class="how">Spin the wheel, snap the challenge, upload it.</p>
+    <p class="prize"><strong>Top 3 snappers win a prize!</strong> Uploads close 21 Dec.</p>
+    <a class="btn-upload" href="https://photos.app.goo.gl/j9GReVAkD1zgFMpX7" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+      Upload your photos
+    </a>
+    <p class="alt">No Google account? WhatsApp your photos to the bride or groom.</p>
+  </section>
+
+  <div class="ornament" aria-hidden="true"><svg width="22" height="12" viewBox="0 0 22 12"><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" transform="translate(11 6) rotate(180) scale(0.6)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" transform="translate(11 6) scale(0.6)"/></svg></div>
+
+  <!-- A) Guess Who Said It -->
+  <section class="block" aria-labelledby="gw-title">
+    <div class="block-head">
+      <h2 id="gw-title">Guess Who Said It?</h2>
+    </div>
+    <button class="reveal" type="button" aria-expanded="false" aria-controls="gw-answers">
+      <span>Tap to reveal answers</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </button>
+    <div class="answers" id="gw-answers" hidden>
+      <ol class="gw">
+        <li><span>Who said “I love you” first?</span><span class="pill groom">Groom</span></li>
+        <li class="both"><span>Who proposed?<em>Surprise! We both did.</em></span><span class="pill">BOTH!</span></li>
+        <li><span>Who is the better cook?</span><span class="pill groom">Groom</span></li>
+        <li><span>Who has a US visa?</span><span class="pill bride">Bride</span></li>
+        <li><span>Who usually does the dishes?</span><span class="pill bride">Bride</span></li>
+        <li><span>Who says “I’m hungry” all the time?</span><span class="pill bride">Bride</span></li>
+        <li><span>Who can fall asleep anywhere?</span><span class="pill groom">Groom</span></li>
+        <li><span>Who likes matcha too matcha?</span><span class="pill bride">Bride</span></li>
+        <li><span>Who is more into wildlife?</span><span class="pill groom">Groom</span></li>
+        <li class="both"><span>Who appreciates you attending our wedding more?<em>Surprise! Both of us, equally.</em></span><span class="pill">BOTH!</span></li>
+        <li><span>Who has travelled more internationally?</span><span class="pill bride">Bride</span></li>
+        <li><span>Who is more likely to start a spontaneous adventure?</span><span class="pill groom">Groom</span></li>
+        <li><span>Who has travelled more domestically?</span><span class="pill groom">Groom</span></li>
+        <li><span>Who cried on our court marriage day?</span><span class="pill groom">Groom</span></li>
+      </ol>
+      <p class="tally">How many did your table get right?</p>
+    </div>
+  </section>
+
+  <!-- B) Sip & Solve crossword -->
+  <section class="block" aria-labelledby="cw-title">
+    <div class="block-head">
+      <h2 id="cw-title">Sip &amp; Solve</h2>
+    </div>
+    <button class="reveal" type="button" aria-expanded="false" aria-controls="cw-answers">
+      <span>Tap to reveal answers</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </button>
+    <div class="answers" id="cw-answers" hidden>
+      <div class="grid" id="cw-grid" role="img" aria-label="Completed crossword grid"></div>
+      <div class="words">
+        <div>
+          <h3>Across</h3>
+          <ol>
+            <li><b>3</b>KARWAR</li>
+            <li><b>6</b>CRAB</li>
+            <li><b>7</b>BATATA</li>
+            <li><b>9</b>PUTTU</li>
+            <li><b>10</b>MUNNAR</li>
+            <li><b>12</b>YELLOW</li>
+          </ol>
+        </div>
+        <div>
+          <h3>Down</h3>
+          <ol>
+            <li><b>1</b>EARL</li>
+            <li><b>2</b>RADIANT</li>
+            <li><b>4</b>GOYA</li>
+            <li><b>5</b>SHANU</li>
+            <li><b>8</b>APRIL</li>
+            <li><b>11</b>GOA</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ornament" aria-hidden="true"><svg width="22" height="12" viewBox="0 0 22 12"><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" transform="translate(11 6) rotate(180) scale(0.6)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" transform="translate(11 6) scale(0.6)"/></svg></div>
+
+  <!-- More to do -->
+  <section class="block" aria-labelledby="more-title">
+    <h2 id="more-title">More to do tonight</h2>
+    <ul class="tonight">
+      <li>
+        <div><h3>Doodle Wall</h3><p>Draw your face and sign your name, then snap it for the Photo Challenge!</p></div>
+      </li>
+      <li>
+        <div><h3>Guest Book Corner</h3><p>Leave us a message in the guest book and add a polaroid.</p><p class="where">In the cosy corner by the entrance path.</p></div>
+      </li>
+      <li>
+        <div><h3>Shot Wall</h3><p>Grab a shot at the end of the entrance path.</p></div>
+      </li>
+      <li>
+        <div><h3>Drinks Spin Wheel <span class="at">At the bar</span></h3></div>
+      </li>
+      <li>
+        <div><h3>Fortune Cookie Table</h3><p>Because we’re fortune-ate to have you!</p></div>
+      </li>
+    </ul>
+  </section>
+
+
+  <div class="ornament" aria-hidden="true"><svg width="22" height="12" viewBox="0 0 22 12"><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" transform="translate(11 6) rotate(180) scale(0.6)"/><path d="M0 0 C5 -5 13 -5 17 0 C13 5 5 5 0 0Z" fill="currentColor" transform="translate(11 6) scale(0.6)"/></svg></div>
+
+  <footer>
+    <p>With love,</p>
+    <p class="names">Gloria &amp; Shannon</p>
+  </footer>
+
+</main>
+
+<script>
+  // Reveal buttons: answers stay hidden until tapped, so tables still playing don't see spoilers.
+  document.querySelectorAll(".reveal").forEach(function (btn) {
+    var label = btn.querySelector("span");
+    btn.addEventListener("click", function () {
+      var panel = document.getElementById(btn.getAttribute("aria-controls"));
+      var open = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", String(!open));
+      panel.hidden = open;
+      label.textContent = open ? "Tap to reveal answers" : "Hide answers";
+    });
+  });
+
+  // Wheel graphic: 12 segments, one per photo challenge.
+  (function () {
+    var g = document.getElementById("segs"), n = 12, r = 44, html = "";
+    for (var i = 0; i < n; i++) {
+      var a0 = (i / n) * 2 * Math.PI - Math.PI / 2, a1 = ((i + 1) / n) * 2 * Math.PI - Math.PI / 2;
+      var x0 = 50 + r * Math.cos(a0), y0 = 50 + r * Math.sin(a0);
+      var x1 = 50 + r * Math.cos(a1), y1 = 50 + r * Math.sin(a1);
+      var fill = i % 2 ? "#fffdf8" : "#6f8a6a";
+      html += '<path d="M50 50 L' + x0.toFixed(2) + " " + y0.toFixed(2) + " A" + r + " " + r + " 0 0 1 " +
+              x1.toFixed(2) + " " + y1.toFixed(2) + ' Z" fill="' + fill + '"/>';
+    }
+    g.innerHTML = html;
+  })();
+
+  // Crossword: 11 rows x 10 cols, "." = empty.
+  var rows = [
+    ".....E..R.",
+    "....KARWAR",
+    "...G.R..D.",
+    ".S.O.L..I.",
+    ".H.Y..CRAB",
+    "BATATA..N.",
+    ".N...PUTTU",
+    "MUNNAR....",
+    ".....I.G..",
+    "...YELLOW.",
+    ".......A.."
+  ];
+  // Clue numbers keyed "row,col" (1-indexed).
+  var nums = {
+    "1,6": 1, "1,9": 2, "2,5": 3, "3,4": 4, "4,2": 5, "5,7": 6,
+    "6,1": 7, "6,6": 8, "7,6": 9, "8,1": 10, "9,8": 11, "10,4": 12
+  };
+  var grid = document.getElementById("cw-grid");
+  rows.forEach(function (row, r) {
+    row.split("").forEach(function (ch, c) {
+      var cell = document.createElement("div");
+      cell.className = "cell";
+      if (ch !== ".") {
+        cell.className += " on";
+        var n = nums[(r + 1) + "," + (c + 1)];
+        cell.innerHTML = (n ? '<span class="num">' + n + "</span>" : "") + ch;
+      }
+      grid.appendChild(cell);
+    });
+  });
+</script>
+</body>
+</html>
